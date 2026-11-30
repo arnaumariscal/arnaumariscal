@@ -1,6 +1,12 @@
-<h1>Hi, I'm Arnau! <br/><a href="https://github.com/arnaumariscal">Data Manager</a>
+<h1>Hi, I'm Arnau! </h1>
 
-<h2>Projects:</h2>
+**Biomedical Data Science | Biostatistics | Bioinformatics**
+
+I work on biomedical data analysis, with a focus on statistical modeling, bioinformatics, and machine learning for health research.
+
+<br/>
+
+<h2>Selected projects:</h2>
 
 - 🔵 <b>Bioinformatics </b>
   - [Differential gene expression analysis from RNA seq data](https://github.com/arnaumariscal/Differential-gene-expression-analysis-from-RNA-seq-data)
@@ -10,8 +16,9 @@
   - [Parkinson’s Disease Classification from Voice Recordings Using Supervised ML](https://github.com/arnaumariscal/Parkinson-s-Disease-Classification---TFM-BiB-UOC)
     
 <br/>
-<br/>
 
-🆔 [<b>ORCID<b>](https://orcid.org/0009-0000-3729-2068): 0009-0000-3729-2068
+<h2>Connect with me:</h2>
 
 💼 [<b>Linkedin<b>](https://www.linkedin.com/in/mariscalarnau): linkedin.com/in/mariscalarnau
+
+🆔 [<b>ORCID<b>](https://orcid.org/0009-0000-3729-2068): 0009-0000-3729-2068
