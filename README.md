@@ -7,7 +7,8 @@
 
 - 🐍 <b>Data Science</b>
   - [Chest X-Ray Classification using Convolutional Neural Networks (CNNs)](https://github.com/arnaumariscal/Chest-X-Ray-Classification-using-CNNs)
-
+  - [Parkinson’s Disease Classification from Voice Recordings Using Supervised ML](https://github.com/arnaumariscal/Parkinson-s-Disease-Classification---TFM-BiB-UOC)
+    
 <br/>
 <br/>
 
